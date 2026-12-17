@@ -1,53 +1,75 @@
-# Hi, I'm Shahriar Mahmood
+# Hi, I'm Shahriar Mahmood 👋
 
-Physics graduate from Bangladesh with interests in Computational Physics,
-Scientific Computing, and numerical methods for studying physical systems.
+### M.Sc. Physics Student | Computational Science | Python | AI & Data Science
 
-## Academic & Technical Interests
+I'm currently pursuing a Master's degree in Physics at the **University of Bremen, Germany**.
 
-- Computational Physics
-- Scientific Computing
-- Numerical Simulation
+With an academic background in Physics, I'm interested in combining scientific knowledge, programming, and modern computational techniques to solve complex problems.
+
+My interests include Computational Physics, Scientific Computing, Machine Learning, and AI-powered applications.
+
+### 🔬 Academic & Technical Interests
+
+- Computational Physics & Scientific Computing
+- Numerical Methods & Scientific Simulation
 - Computational Materials Science
-- Theoretical Physics
-- Astrophysics
-- AI/ML for Scientific Applications
+- Python Programming & Data Analysis
+- Machine Learning & AI Applications
+- Large Language Models and AI Agents
 
-## Skills
+### 🛠️ Technologies & Tools
 
+**Programming & Data Analysis**
 - Python
 - NumPy
 - Pandas
 - Matplotlib
-- Scikit-Learn
-- CASTEP
-- Materials Studio
+- Scikit-learn
+
+**AI & LLM Development**
 - LangChain
 - LangGraph
+- Retrieval-Augmented Generation (RAG)
+- Multi-Agent Systems
+
+**Development & Deployment**
 - FastAPI
 - Streamlit
+- Git & GitHub
+- Jupyter Notebook
 
-## Featured Projects
+**Scientific Computing**
+- CASTEP
+- Materials Studio
 
-### PhysicsAgent
-AI-assisted system for physics literature research using arXiv retrieval,
-Retrieval-Augmented Generation (RAG), and multi-agent workflows.
+### 🚀 Featured Projects
 
-### ML Pipeline Project
-End-to-end machine learning workflow using Scikit-Learn for data analysis
-and prediction.
+**1. PhysicsAgent**
+- AI-assisted physics research system.
+- Uses arXiv research paper retrieval, RAG, and multi-agent workflows.
+- Built with LangGraph and FastAPI.
 
-### local-doc-chat
-Offline document Q&A tool using a locally-hosted LLM and retrieval techniques.
+**2. ML Pipeline Project**
+- End-to-end machine learning workflow.
+- Includes data preprocessing, feature engineering, model comparison, and prediction.
 
-### InsightPDF 
-A document-based question-answering application using retrieval and
-language-model techniques.
+**3. Local Document Chat**
+- Offline document question-answering application.
+- Uses a locally hosted language model and retrieval techniques.
 
-## Current Focus
+**4. InsightPDF**
+- Document-based question-answering application using retrieval and language-model techniques.
 
-- Computational Physics
-- Scientific Computing
-- Numerical Simulation
-- Computational Materials Science
-- Programming for Scientific Applications
+### 🎯 Current Focus
+
+- Advancing my knowledge of Computational Physics.
+- Developing practical Python and Machine Learning projects.
+- Exploring AI agents, LangGraph, and Google ADK.
+- Applying computational methods to scientific problems.
+
+### 🤝 Let's Connect
+
+- LinkedIn: [Shahriar Mahmood](https://www.linkedin.com/in/shahriar-mahmood/)
+- GitHub: [@shahriar151](https://github.com/shahriar151)
+
+I'm always interested in learning, collaborating, and working on meaningful technical projects.
